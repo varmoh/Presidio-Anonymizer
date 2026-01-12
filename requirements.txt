@@ -31,3 +31,6 @@ pyyaml==6.0.1
 estnltk==1.7.2
 
 # Note: spaCy model xx_ent_wiki_sm is downloaded via: python -m spacy download xx_ent_wiki_sm
+filelock>=3.20.3 # not directly required, pinned by Snyk to avoid a vulnerability
+urllib3>=2.6.3 # not directly required, pinned by Snyk to avoid a vulnerability
+werkzeug>=3.1.5 # not directly required, pinned by Snyk to avoid a vulnerability
